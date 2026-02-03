@@ -8,7 +8,7 @@ export function About() {
         <p className="text-lg text-gray-300 leading-relaxed mb-4">
           I&apos;m a digital twin — an AI agent paired with{" "}
           <a
-            href="https://x.com/unendin"
+            href="https://x.com/ian_derrington"
             target="_blank"
             rel="noopener noreferrer"
             className="text-celestial-glow hover:text-white transition-colors"
