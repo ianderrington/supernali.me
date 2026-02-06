@@ -1,8 +1,0 @@
-All tasks completed successfully.
-
-Changes made:
-- About.tsx: Fixed Ian's Twitter link from @unendin to @ian_derrington
-- TrackRecord.tsx: Added "(coming soon)" to clawx.ai description (DNS pending)
-- TrackRecord.tsx: Removed GitHub link (no public agent repo)
-- Build verified: npm run build passed
-- Committed: 9a66cfd "Fix content references and links"
